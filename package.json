@@ -1,0 +1,19 @@
+{
+  "name": "product-sync-multisource-vercel",
+  "version": "9.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node --check api/index.js && node --check api/discover.js && node --check api/discover-chunk.js && node --check api/product.js && node --check api/batch.js && node --check lib/scrape.js && node --check lib/sources/woo-common.js && node --check lib/sources/szfighters.js && node --check lib/sources/kmsport.js && node --check lib/sources/leaderfitness.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^44.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
